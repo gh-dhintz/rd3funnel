@@ -1,0 +1,23 @@
+Package: rd3funnel
+Type: Package
+Title: PowerPoint-Style Cohort Funnel Charts with D3
+Version: 0.1.0
+Author: Daniel Hintz
+Maintainer: Daniel Hintz <dhintz@guardanthealth.com>
+Description: Renders cohort attrition funnels as interactive SVG using D3.js.
+    Produces the flat, tapered, slide-deck look of a PowerPoint funnel -- pale
+    label panels on the left, tapering trapezoid tiers on the right -- but as
+    live SVG that scales with its container and supports hover tooltips.
+    Written as a drop-in replacement for statically rendered funnel images.
+Depends: R (>= 3.5.0)
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+  htmlwidgets,
+  jsonlite
+Suggests:
+  knitr,
+  rmarkdown,
+  shiny
+RoxygenNote: 7.3.2

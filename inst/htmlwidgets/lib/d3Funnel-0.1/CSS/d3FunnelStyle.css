@@ -1,0 +1,59 @@
+/* d3Funnel 0.1 -- styling for the cohort funnel widget.
+ *
+ * Deliberately minimal: fills, fonts and geometry are all set inline from R
+ * options so a caller can restyle the chart without editing this file. What
+ * lives here is only what CSS does better than attributes -- the tooltip, and
+ * transitions.
+ */
+
+.d3-cohort-funnel {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.d3-cohort-funnel .cf-band {
+  transition: opacity 120ms ease-in-out;
+}
+
+/* Text is drawn as SVG <text> with inline styles; stop it being selectable so
+   dragging across the chart does not highlight the numbers. */
+.d3-cohort-funnel .cf-label,
+.d3-cohort-funnel .cf-value {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+}
+
+.cf-tooltip {
+  position: absolute;
+  pointer-events: none;
+  z-index: 20;
+  min-width: 190px;
+  padding: 9px 12px;
+  border-radius: 6px;
+  background: #232934;
+  color: #ffffff;
+  font-family: Raleway, "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  font-size: 12.5px;
+  line-height: 1.45;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.22);
+  transition: opacity 120ms ease-in-out;
+}
+
+.cf-tooltip .cf-tt-title {
+  font-weight: 600;
+  margin-bottom: 5px;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.cf-tooltip .cf-tt-row {
+  display: flex;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.cf-tooltip .cf-tt-row span {
+  opacity: 0.78;
+}
