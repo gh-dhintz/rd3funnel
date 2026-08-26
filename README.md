@@ -4,11 +4,6 @@ PowerPoint-style cohort attrition funnels as D3 SVG, wrapped as an R
 htmlwidget. Same shape as [`rd3survival`](https://github.com/gh-dhintz/rd3survival):
 an R wrapper, a vendored D3 build, and a `d3.*` plugin doing the drawing.
 
-Built to replace statically rendered funnel images — the kind produced offline
-by a magick compositing script and committed as a PNG — with a chart that is
-drawn in the browser, scales with its container, and carries its numbers in
-code rather than in pixels.
-
 ## Install
 
 ```r
