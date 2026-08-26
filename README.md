@@ -6,6 +6,12 @@ an R wrapper, a vendored D3 build, and a `d3.*` plugin doing the drawing.
 
 ## Install
 
+
+```r
+# install from github
+pak::pak("gh-dhintz/rd3funnel") 
+```
+
 ```r
 # from a local checkout
 install.packages("/path/to/rd3funnel", repos = NULL, type = "source")
